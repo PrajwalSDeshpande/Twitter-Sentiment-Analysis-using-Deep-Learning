@@ -4,7 +4,7 @@ import pickle
 from tensorflow.keras.preprocessing.sequence  import pad_sequences
 import numpy as np
 model=load_model('model.h5')
-with open('Tokenizer.pkl','rb') as file:
+with open('tokenizer.pkl','rb') as file:
     tokenizer=pickle.load(file)
 st.title('Twitter tweets Sentiment Analysis')
 tweet=st.text_area("Enter the tweet:")
